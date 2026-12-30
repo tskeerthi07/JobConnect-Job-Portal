@@ -1,16 +1,135 @@
-# React + Vite
+# JobConnect – Job Portal
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+JobConnect is a full-stack job portal application developed using React, Spring Boot, Java, and MySQL. It provides a platform where candidates can explore job opportunities and apply for jobs, while administrators can manage job postings and applications.
 
-Currently, two official plugins are available:
+## Technologies Used
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+**Frontend**
+- React.js
+- JavaScript
+- HTML5
+- CSS3
+- Vite
 
-## React Compiler
+**Backend**
+- Java
+- Spring Boot
+- Spring Data JPA
+- REST APIs
+- Maven
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+**Database**
+- MySQL
 
-## Expanding the ESLint configuration
+## Key Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Candidate Module
+- Candidate registration and login.
+- Candidate dashboard.
+- Browse available job opportunities.
+- Search jobs and filter by location.
+- Apply for jobs.
+- Upload PDF resumes.
+- View submitted applications.
+- Track application status.
+
+### Admin Module
+- Admin registration and login.
+- Admin dashboard.
+- Add new job postings.
+- Edit existing job postings.
+- Delete job postings.
+- View and manage candidate applications.
+
+## Project Structure
+
+```text
+JobConnect/
+├── frontend/
+│   ├── public/
+│   ├── src/
+│   │   ├── AdminDashboard.jsx
+│   │   ├── AdminLogin.jsx
+│   │   ├── CandidateDashboard.jsx
+│   │   ├── CandidateLogin.jsx
+│   │   ├── CandidateRegister.jsx
+│   │   └── JobList.jsx
+│   └── package.json
+│
+└── jobconnect/
+    ├── src/main/java/com/jobconnect/
+    │   ├── config/
+    │   ├── controller/
+    │   ├── entity/
+    │   ├── repository/
+    │   └── service/
+    ├── src/main/resources/
+    │   └── application.properties
+    └── pom.xml
+```
+
+## How to Run the Project
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/tskeerthi07/JobConnect-Job-Portal.git
+cd JobConnect-Job-Portal
+```
+
+### 2. Start the MySQL database
+
+Create a MySQL database named:
+
+```sql
+CREATE DATABASE jobconnect;
+```
+
+Configure your database username and password using environment variables.
+
+### 3. Run the Spring Boot backend
+
+Open a terminal:
+
+```bash
+cd jobconnect
+```
+
+Set your database password in the terminal environment, then run:
+
+```bash
+./mvnw spring-boot:run
+```
+
+On Windows PowerShell, use:
+
+```powershell
+.\mvnw.cmd spring-boot:run
+```
+
+Backend URL: `http://localhost:8080`
+
+### 4. Run the React frontend
+
+Open another terminal:
+
+```bash
+cd frontend
+npm install
+npm run dev
+```
+
+Frontend URL: `http://localhost:5173`
+
+## Future Enhancements
+
+- Email notifications.
+- Advanced job filtering.
+- Company profiles.
+- Enhanced security features.
+
+## Author
+
+**Keerthi TS**
+
+GitHub: https://github.com/tskeerthi07
