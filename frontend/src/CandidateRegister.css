@@ -1,0 +1,156 @@
+
+* {
+  box-sizing: border-box;
+}
+
+.candidate-register-page {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+  background: linear-gradient(135deg, #eaf1ff, #f5f7fc, #e8edff);
+  font-family: Arial, sans-serif;
+}
+
+.candidate-register-card {
+  width: 100%;
+  max-width: 460px;
+  padding: 38px 40px;
+  background: #ffffff;
+  border-radius: 18px;
+  box-shadow: 0 15px 45px rgba(31, 55, 100, 0.12);
+}
+
+.candidate-register-card h1 {
+  margin: 0 0 10px;
+  color: #172b4d;
+  font-size: 27px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.candidate-register-card > p {
+  margin: 0 0 28px;
+  color: #78849a;
+  font-size: 14px;
+  text-align: center;
+  line-height: 1.6;
+}
+
+.candidate-register-card form {
+  display: flex;
+  flex-direction: column;
+}
+
+.candidate-register-card label {
+  margin: 15px 0 8px;
+  color: #263653;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.candidate-register-card input {
+  width: 100%;
+  height: 47px;
+  padding: 0 14px;
+  border: 1px solid #dce3ef;
+  border-radius: 8px;
+  outline: none;
+  background: #fafbfe;
+  color: #263653;
+  font-size: 14px;
+  transition: 0.2s ease;
+}
+
+.candidate-register-card input::placeholder {
+  color: #a2adbf;
+}
+
+.candidate-register-card input:focus {
+  border-color: #3568d4;
+  background: #ffffff;
+  box-shadow: 0 0 0 3px rgba(53, 104, 212, 0.10);
+}
+
+.candidate-register-card form > button {
+  width: 100%;
+  height: 49px;
+  margin-top: 26px;
+  border: none;
+  border-radius: 8px;
+  background: #2859bd;
+  color: white;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.candidate-register-card form > button:hover {
+  background: #19469f;
+  transform: translateY(-1px);
+}
+
+.candidate-register-card form > button:disabled {
+  background: #91a9d8;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.candidate-register-message {
+  margin: 15px 0 0;
+  padding: 11px;
+  border-radius: 7px;
+  background: #fff0f0;
+  color: #c0392b;
+  font-size: 13px;
+  text-align: center;
+}
+
+.candidate-register-card > p:last-of-type {
+  margin: 23px 0 0;
+  color: #78849a;
+  font-size: 14px;
+}
+
+.candidate-register-card > p button {
+  padding: 0;
+  border: none;
+  background: transparent;
+  color: #2859bd;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.candidate-register-card > p button:hover {
+  text-decoration: underline;
+}
+
+.candidate-register-back {
+  display: block;
+  margin: 18px auto 0;
+  padding: 8px 15px;
+  border: 1px solid #dce3ef;
+  border-radius: 7px;
+  background: white;
+  color: #52627b;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.candidate-register-back:hover {
+  background: #f2f5fb;
+}
+
+@media (max-width: 500px) {
+  .candidate-register-card {
+    padding: 28px 22px;
+  }
+
+  .candidate-register-card h1 {
+    font-size: 23px;
+  }
+}

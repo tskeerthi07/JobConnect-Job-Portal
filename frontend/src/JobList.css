@@ -1,0 +1,145 @@
+
+.job-list-page {
+  min-height: 100vh;
+  padding: 50px 7%;
+  background: #f5f7fb;
+  font-family: Arial, sans-serif;
+}
+
+.job-list-header {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.job-list-header h1 {
+  color: #172b4d;
+  font-size: 34px;
+  margin-bottom: 10px;
+}
+
+.job-list-header p {
+  color: #758198;
+  font-size: 15px;
+}
+
+.job-list-search {
+  max-width: 650px;
+  margin: 0 auto 40px;
+}
+
+.job-list-search input {
+  width: 100%;
+  height: 52px;
+  padding: 0 18px;
+  border: 1px solid #dce3ef;
+  border-radius: 10px;
+  outline: none;
+  background: white;
+  font-size: 15px;
+  box-shadow: 0 4px 15px rgba(30, 50, 90, 0.04);
+}
+
+.job-list-search input:focus {
+  border-color: #2859bd;
+  box-shadow: 0 0 0 3px rgba(40, 89, 189, 0.1);
+}
+
+.job-list-container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+.job-list-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.job-list-card {
+  padding: 25px;
+  background: white;
+  border: 1px solid #e6eaf1;
+  border-radius: 13px;
+  box-shadow: 0 5px 20px rgba(30, 50, 90, 0.05);
+  transition: 0.25s ease;
+}
+
+.job-list-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 28px rgba(30, 50, 90, 0.1);
+}
+
+.job-list-card h2 {
+  margin: 0 0 10px;
+  color: #1c3155;
+  font-size: 20px;
+}
+
+.job-list-card h3 {
+  margin: 0 0 20px;
+  color: #2859bd;
+  font-size: 15px;
+}
+
+.job-list-card p {
+  margin: 10px 0;
+  color: #65728a;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.job-list-card .job-list-description {
+  min-height: 55px;
+  margin-top: 17px;
+  color: #7c8799;
+}
+
+.job-list-card button {
+  width: 100%;
+  height: 43px;
+  margin-top: 15px;
+  border: none;
+  border-radius: 7px;
+  background: #2859bd;
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.job-list-card button:hover {
+  background: #19469f;
+}
+
+.job-list-message {
+  padding: 30px;
+  color: #65728a;
+  text-align: center;
+}
+
+.job-list-error {
+  padding: 15px;
+  color: #c0392b;
+  text-align: center;
+}
+
+@media (max-width: 950px) {
+  .job-list-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .job-list-page {
+    padding: 35px 18px;
+  }
+
+  .job-list-header h1 {
+    font-size: 26px;
+  }
+
+  .job-list-grid {
+    grid-template-columns: 1fr;
+  }
+}
