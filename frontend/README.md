@@ -133,3 +133,17 @@ Frontend URL: `http://localhost:5173`
 **Keerthi TS**
 
 GitHub: https://github.com/tskeerthi07
+
+## Screenshots
+
+### Candidate Registration
+![Candidate Registration](public/screenshots/candidate-register.png)
+
+### Candidate Login
+![Candidate Login](public/screenshots/candidate-login.png)
+
+### Candidate Dashboard
+![Candidate Dashboard](public/screenshots/candidate-dashboard.png)
+
+### Admin Dashboard
+![Admin Dashboard](public/screenshots/admin-dashboard.png)
