@@ -136,14 +136,10 @@ GitHub: https://github.com/tskeerthi07
 
 ## Screenshots
 
-### Candidate Registration
-![Candidate Registration](public/screenshots/candidate-register.png)
+![Candidate Registration](frontend/public/screenshots/candidate-register.png)
 
-### Candidate Login
-![Candidate Login](public/screenshots/candidate-login.png)
+![Candidate Login](frontend/public/screenshots/candidate-login.png)
 
-### Candidate Dashboard
-![Candidate Dashboard](public/screenshots/candidate-dashboard.png)
+![Home Page](frontend/public/screenshots/home_page.png)
 
-### Admin Dashboard
-![Admin Dashboard](public/screenshots/admin-dashboard.png)
+![Admin Dashboard](frontend/public/screenshots/admin-dashboard.png)
